@@ -1,0 +1,108 @@
+.dashboard-container {
+  display: flex;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+h1 {
+  color: #34495e;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.form-section h2 {
+  margin-bottom: 10px;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.form-section button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #2980b9;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.property-card,
+.agreement-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.agreement-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  margin-bottom: 15px;
+  transition: 0.2s ease-in-out;
+}
+
+.agreement-card:hover {
+  transform: translateY(-2px);
+}
+
+.agreement-card h4 {
+  color: #004aad;
+  margin-bottom: 8px;
+}
+
+.approved {
+  color: green;
+  font-weight: 600;
+}
+
+.pending {
+  color: orange;
+  font-weight: 600;
+}
+
+.rejected {
+  color: red;
+  font-weight: 600;
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: #0055ff;
+  font-weight: 600;
+}
+
+.view-btn:hover {
+  text-decoration: underline;
+}
